@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:snow_brick_slab",
+    "minecraft:snow_brick_slab"
+  ],
+  "result": {
+    "id": "minecraft:snow_bricks",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:calcite_slab",
+    "minecraft:calcite_slab"
+  ],
+  "result": {
+    "id": "minecraft:calcite",
+    "count": 1
+  }
+}
